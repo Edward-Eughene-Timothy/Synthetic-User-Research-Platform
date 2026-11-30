@@ -1,5 +1,6 @@
 import random
 
+
 def generate_persona():
 
     occupations = [
@@ -46,8 +47,26 @@ def generate_behavior(persona):
 
     return persona
 
+def generate_psychology():
+    profile = {
+        "risk_taking": random.choice(
+            ["Low", "Medium", "High"]
+        ),
+        "price_sensitivity": random.choice(
+            ["Low", "Medium", "High"]
+        ),
+        "brand_loyalty": random.choice(
+            ["Low", "Medium", "High"]
+        ),
+        "technology_adoption": random.choice(
+            ["Low", "Medium", "High"]
+        )
+    }
+    return profile
+
 
 if __name__ == "__main__":
     user = generate_persona()
     generate_behavior(user)
     print(user)
+    print(generate_psychology())
