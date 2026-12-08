@@ -1,0 +1,14 @@
+{
+    "experiment_id": "20261207_163427_06",
+    "timestamp": "2026-12-07T16:34:27",
+    "product": "Online Shopping App",
+    "question": "What do you expect from this product?",
+    "features": [
+        "free delivery",
+        "cash on delivery",
+        "AI recommendations"
+    ],
+    "number_of_users": 32,
+    "status": "Completed",
+    "result": "Top rated feature: free delivery (3.41/5)"
+}

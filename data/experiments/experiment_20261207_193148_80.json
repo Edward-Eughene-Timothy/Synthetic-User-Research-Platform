@@ -1,0 +1,15 @@
+{
+    "experiment_id": "20261207_193148_80",
+    "timestamp": "2026-12-07T19:31:48",
+    "product": "AI Study & Productivity Planner",
+    "question": "What do you expect from this product? | Would you pay \u20b9499/month for a subscription? | What is your biggest frustration with existing tools?",
+    "features": [
+        "free delivery",
+        "cash on delivery",
+        "AI recommendations",
+        "student discount"
+    ],
+    "number_of_users": 20,
+    "status": "Completed",
+    "result": "[Hindi (\u0939\u093f\u0928\u094d\u0926\u0940)] Top feature: cash on delivery (3.8/5) | Avg adoption: 69.9%"
+}

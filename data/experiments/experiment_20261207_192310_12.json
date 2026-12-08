@@ -1,0 +1,16 @@
+{
+    "experiment_id": "20261207_192310_12",
+    "timestamp": "2026-12-07T19:23:10",
+    "product": "apple computers",
+    "question": "What do you expect from this product? | Would you pay \u20b9499/month for a subscription? | What is your biggest frustration with existing tools?",
+    "features": [
+        "free delivery",
+        "cash on delivery",
+        "AI recommendations",
+        "student discount",
+        "MAC os"
+    ],
+    "number_of_users": 83,
+    "status": "Completed",
+    "result": "[Hindi (\u0939\u093f\u0928\u094d\u0926\u0940)] Top feature: cash on delivery (3.75/5) | Avg adoption: 74.9%"
+}
