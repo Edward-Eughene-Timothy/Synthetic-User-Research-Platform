@@ -1,4 +1,5 @@
 import time
+
 import pandas as pd
 import plotly.express as px
 import streamlit as st
@@ -344,7 +345,7 @@ if "users_df" in st.session_state:
 
             with sc2:
                 st.markdown("**Average Memory Polarity by Segment**")
-                seg_pol = (
+                seg_pol = (  # pyright: ignore[reportCallIssue]
                     enriched_mem.dropna(subset=["behavior"])
                     .groupby("behavior", as_index=False)["polarity_score"]
                     .mean()

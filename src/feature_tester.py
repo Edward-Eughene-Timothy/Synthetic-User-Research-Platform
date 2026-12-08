@@ -11,9 +11,7 @@ def test_features(feature_list=None, persona=None):
     for feature in target_features:
         f_low = feature.lower()
         # Bias ratings realistically based on persona behavior
-        if behavior == "price conscious" and any(k in f_low for k in ["free", "discount", "cod", "cash"]):
-            rating = random.randint(4, 5)
-        elif behavior == "technology focused" and any(k in f_low for k in ["ai", "smart", "auto", "analytics"]):
+        if behavior == "price conscious" and any(k in f_low for k in ["free", "discount", "cod", "cash"]) or behavior == "technology focused" and any(k in f_low for k in ["ai", "smart", "auto", "analytics"]):
             rating = random.randint(4, 5)
         elif behavior == "price conscious" and any(k in f_low for k in ["premium", "pro", "paid"]):
             rating = random.randint(1, 3)

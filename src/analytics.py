@@ -130,7 +130,7 @@ def search_interviews(df: pd.DataFrame, query: str) -> pd.DataFrame:
         .apply(lambda col: col.str.contains(query.strip(), case=False, na=False))
         .any(axis=1)
     )
-    return df[mask]
+    return df[mask]  # pyright: ignore[reportReturnType]
 
 
 def analyze_memory_sentiment(memory_log: list[dict]) -> pd.DataFrame:
