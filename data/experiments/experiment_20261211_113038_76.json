@@ -1,0 +1,14 @@
+{
+    "experiment_id": "20261211_113038_76",
+    "timestamp": "2026-12-11T11:30:38",
+    "product": "AI Tutor",
+    "question": "Will you welcome these features for our product",
+    "features": [
+        "pay as you go pricing for one on one online sessions",
+        "homework based performance analysis",
+        "report generation on student metrics for parents"
+    ],
+    "number_of_users": 2,
+    "status": "Completed",
+    "result": "Top feature: homework based performance analysis (4.0/5) | Sentiment: Positive (+0.50) | Avg adoption: 75.0%"
+}

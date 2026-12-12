@@ -1,1 +1,1 @@
-# Synthetic-User-Research-Platform
+# SLURP — Synthetic Live User Research Platform

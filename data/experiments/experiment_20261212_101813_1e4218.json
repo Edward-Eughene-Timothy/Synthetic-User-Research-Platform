@@ -1,0 +1,632 @@
+{
+  "experiment_id": "20261212_101813_1e4218",
+  "timestamp": "2026-12-12T10:18:13.457742+00:00",
+  "product": "AI Tutor",
+  "question": "Will you welcome these features for our product",
+  "features": [
+    "pay as you go pricing for one on one online sessions",
+    "homework based performance analysis",
+    "report generation on student metrics for parents"
+  ],
+  "number_of_users": 2,
+  "status": "completed",
+  "result": "Top feature: homework based performance analysis (4.0/5) | Sentiment: Positive (+0.41) | Avg adoption: 75.0%",
+  "payload": {
+    "insights": {
+      "executive_summary": "The AI Tutor product demonstrates strong overall adoption potential (75.0% adoption score) across its synthetic panel of 2 users, driven heavily by flexible pay-as-you-go pricing and automated homework performance analysis. However, minor friction points exist around UI complexity, data accuracy concerns, and irrelevant parent reporting features for independent users.",
+      "feature_sentiment_verdict": "Mixed-to-Positive; pay-as-you-go pricing and homework analysis enjoy strong positive and neutral-to-positive ratings, whereas parent report generation exhibits negative sentiment due to target audience mismatches and cluttered layouts.",
+      "key_themes": [
+        "Financial flexibility through pay-as-you-go pricing",
+        "Value of automated homework analysis for tracking progress",
+        "Usability and targeting mismatches regarding parent reports and UI complexity"
+      ],
+      "top_opportunities": [
+        "Streamline the booking interface for pay-as-you-go online sessions to reduce friction",
+        "Enhance transparency and UI layout for homework-based performance analysis and parent metrics",
+        "Introduce customizable user roles to tailor features like parent reports for independent learners"
+      ],
+      "probe_followups": [
+        "What specific UI changes are needed to make the booking interface less complex?",
+        "How can we improve data accuracy perception for homework-based performance analysis?",
+        "Would customizable or toggleable dashboards solve the irrelevance of parent metrics for independent users?"
+      ],
+      "structured_insights": [
+        {
+          "title": "Flexible Pricing Drives High Appeal",
+          "category": "pricing",
+          "interpretation": "Pay-as-you-go pricing strongly appeals to budget-conscious users, though minor booking interface complexities require refinement.",
+          "relevant_features": [
+            "pay as you go pricing for one on one online sessions"
+          ],
+          "supporting_evidence_ids": [
+            "EV-P-1001-F001",
+            "EV-P-1002-F004",
+            "EV-P-1001-I001"
+          ],
+          "contradictory_evidence_ids": [],
+          "recommended_action": "Optimize the booking workflow to complement the popular pay-as-you-go pricing structure.",
+          "uncertainty_note": "Panel size of n=2 requires validation with a larger user cohort."
+        },
+        {
+          "title": "Homework Analysis Value vs. Accuracy Concerns",
+          "category": "adoption_driver",
+          "interpretation": "Automated homework analysis saves time and provides actionable insights, but users desire clearer data accuracy validation.",
+          "relevant_features": [
+            "homework based performance analysis"
+          ],
+          "supporting_evidence_ids": [
+            "EV-P-1001-F002",
+            "EV-P-1002-F005"
+          ],
+          "contradictory_evidence_ids": [],
+          "recommended_action": "Provide clear documentation or indicators showing how homework performance metrics are calculated to build user trust.",
+          "uncertainty_note": "Quantitative spread ranges from 3/5 to 5/5, indicating differing user expectations."
+        }
+      ],
+      "synthetic_disclaimer": "Synthetic Research Finding: Generated from simulated synthetic personas rather than real-world customers. Treat directional patterns as hypotheses requiring human empirical validation.",
+      "evidence_insights": [
+        {
+          "insight_id": "INS-001",
+          "title": "Flexible Pricing Drives High Appeal",
+          "description": "Pay-as-you-go pricing strongly appeals to budget-conscious users, though minor booking interface complexities require refinement.",
+          "llm_interpretation": "Pay-as-you-go pricing strongly appeals to budget-conscious users, though minor booking interface complexities require refinement.",
+          "category": "pricing",
+          "supporting_persona_ids": [
+            "P-1001",
+            "P-1002"
+          ],
+          "supporting_interview_refs": [
+            "EV-P-1001-I001"
+          ],
+          "supporting_feature_eval_refs": [
+            "EV-P-1001-F001",
+            "EV-P-1002-F004"
+          ],
+          "supporting_evidence": [
+            {
+              "evidence_id": "EV-P-1001-F001",
+              "persona_id": "P-1001",
+              "persona_name": "Maya Chen",
+              "source_type": "feature_evaluation",
+              "evidence_kind": "quantitative",
+              "feature_name": "pay as you go pricing for one on one online sessions",
+              "question": null,
+              "rating": 4,
+              "sentiment": "Positive",
+              "polarity_score": 0.8,
+              "verbatim_quote": "Flexible pricing fits my tight budget better than monthly subscriptions."
+            },
+            {
+              "evidence_id": "EV-P-1002-F004",
+              "persona_id": "P-1002",
+              "persona_name": "David Okafor",
+              "source_type": "feature_evaluation",
+              "evidence_kind": "quantitative",
+              "feature_name": "pay as you go pricing for one on one online sessions",
+              "question": null,
+              "rating": 4,
+              "sentiment": "Positive",
+              "polarity_score": 0.6,
+              "verbatim_quote": "Flexible pricing is great, but the booking interface feels too complex for a quick session."
+            },
+            {
+              "evidence_id": "EV-P-1001-I001",
+              "persona_id": "P-1001",
+              "persona_name": "P-1001",
+              "source_type": "interview",
+              "evidence_kind": "qualitative",
+              "feature_name": null,
+              "question": "Will you welcome these features for our product",
+              "rating": null,
+              "sentiment": "Neutral",
+              "polarity_score": 0.3,
+              "verbatim_quote": "I like the pay-as-you-go option, but the parent reports don't apply to me since I'm independent."
+            }
+          ],
+          "contradictory_evidence": [],
+          "relevant_feature_names": [
+            "pay as you go pricing for one on one online sessions"
+          ],
+          "evidence_count": 3,
+          "quantitative_evidence_count": 2,
+          "qualitative_evidence_count": 1,
+          "confidence_note": "Small synthetic panel (n=2): directional observation only; statistical confidence cannot be inferred.",
+          "uncertainty_note": "Panel size of n=2 requires validation with a larger user cohort.",
+          "recommended_action": "Optimize the booking workflow to complement the popular pay-as-you-go pricing structure.",
+          "validation_status": "grounded",
+          "is_synthetic": true,
+          "rejected_citations": []
+        },
+        {
+          "insight_id": "INS-002",
+          "title": "Homework Analysis Value vs. Accuracy Concerns",
+          "description": "Automated homework analysis saves time and provides actionable insights, but users desire clearer data accuracy validation.",
+          "llm_interpretation": "Automated homework analysis saves time and provides actionable insights, but users desire clearer data accuracy validation.",
+          "category": "adoption_driver",
+          "supporting_persona_ids": [
+            "P-1001",
+            "P-1002"
+          ],
+          "supporting_interview_refs": [],
+          "supporting_feature_eval_refs": [
+            "EV-P-1001-F002",
+            "EV-P-1002-F005"
+          ],
+          "supporting_evidence": [
+            {
+              "evidence_id": "EV-P-1001-F002",
+              "persona_id": "P-1001",
+              "persona_name": "Maya Chen",
+              "source_type": "feature_evaluation",
+              "evidence_kind": "quantitative",
+              "feature_name": "homework based performance analysis",
+              "question": null,
+              "rating": 3,
+              "sentiment": "Neutral",
+              "polarity_score": 0.2,
+              "verbatim_quote": "Useful for tracking progress, but I worry about data accuracy."
+            },
+            {
+              "evidence_id": "EV-P-1002-F005",
+              "persona_id": "P-1002",
+              "persona_name": "David Okafor",
+              "source_type": "feature_evaluation",
+              "evidence_kind": "quantitative",
+              "feature_name": "homework based performance analysis",
+              "question": null,
+              "rating": 5,
+              "sentiment": "Positive",
+              "polarity_score": 0.9,
+              "verbatim_quote": "Automated analysis saves time and provides instant, actionable insights for students."
+            }
+          ],
+          "contradictory_evidence": [],
+          "relevant_feature_names": [
+            "homework based performance analysis"
+          ],
+          "evidence_count": 2,
+          "quantitative_evidence_count": 2,
+          "qualitative_evidence_count": 0,
+          "confidence_note": "Small synthetic panel (n=2): directional observation only; statistical confidence cannot be inferred.",
+          "uncertainty_note": "Quantitative spread ranges from 3/5 to 5/5, indicating differing user expectations.",
+          "recommended_action": "Provide clear documentation or indicators showing how homework performance metrics are calculated to build user trust.",
+          "validation_status": "grounded",
+          "is_synthetic": true,
+          "rejected_citations": []
+        }
+      ],
+      "rejected_fabricated_citations": [],
+      "evidence_catalog_size": 8
+    },
+    "execution_meta": {
+      "study_id": "STD-3e8cb94944",
+      "orchestration_mode": "Agentic (CrewAI)",
+      "last_provider": "gemini",
+      "providers_used": [
+        "gemini",
+        "groq"
+      ],
+      "models_used": [
+        "gemini-3.5-flash-lite",
+        "qwen/qwen3.8-27b"
+      ],
+      "panel_size": 2,
+      "calls_logged": 5,
+      "rag_injection_flags": [],
+      "diagnostic_warnings": []
+    },
+    "feature_statistics": [
+      {
+        "feature_name": "pay as you go pricing for one on one online sessions",
+        "sample_count": 2,
+        "mean_rating": 4.0,
+        "median_rating": 4.0,
+        "standard_deviation": 0.0,
+        "minimum_rating": 4,
+        "maximum_rating": 4,
+        "rating_spread": 0,
+        "rating_distribution": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 2,
+          "5": 0
+        },
+        "inter_persona_agreement": 1.0,
+        "has_rating_disagreement": false,
+        "mean_polarity": 0.7,
+        "positive_percentage": 100.0,
+        "neutral_percentage": 0.0,
+        "negative_percentage": 0.0,
+        "has_sentiment_disagreement": false,
+        "supporting_persona_ids": [
+          "P-1001",
+          "P-1002"
+        ],
+        "opposing_sentiment_records": [],
+        "evidence_coverage": 100.0,
+        "qualitative_contradiction_note": "No opposing sentiment stances detected."
+      },
+      {
+        "feature_name": "homework based performance analysis",
+        "sample_count": 2,
+        "mean_rating": 4.0,
+        "median_rating": 4.0,
+        "standard_deviation": 1.414,
+        "minimum_rating": 3,
+        "maximum_rating": 5,
+        "rating_spread": 2,
+        "rating_distribution": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 0,
+          "5": 1
+        },
+        "inter_persona_agreement": 0.5,
+        "has_rating_disagreement": true,
+        "mean_polarity": 0.55,
+        "positive_percentage": 50.0,
+        "neutral_percentage": 50.0,
+        "negative_percentage": 0.0,
+        "has_sentiment_disagreement": false,
+        "supporting_persona_ids": [
+          "P-1001",
+          "P-1002"
+        ],
+        "opposing_sentiment_records": [],
+        "evidence_coverage": 100.0,
+        "qualitative_contradiction_note": "Quantitative rating spread (3-5) without opposing sentiment stances; treat as dispersion rather than qualitative contradiction."
+      },
+      {
+        "feature_name": "report generation on student metrics for parents",
+        "sample_count": 2,
+        "mean_rating": 2.5,
+        "median_rating": 2.5,
+        "standard_deviation": 0.707,
+        "minimum_rating": 2,
+        "maximum_rating": 3,
+        "rating_spread": 1,
+        "rating_distribution": {
+          "1": 0,
+          "2": 1,
+          "3": 1,
+          "4": 0,
+          "5": 0
+        },
+        "inter_persona_agreement": 0.75,
+        "has_rating_disagreement": false,
+        "mean_polarity": -0.1,
+        "positive_percentage": 0.0,
+        "neutral_percentage": 50.0,
+        "negative_percentage": 50.0,
+        "has_sentiment_disagreement": false,
+        "supporting_persona_ids": [
+          "P-1001",
+          "P-1002"
+        ],
+        "opposing_sentiment_records": [],
+        "evidence_coverage": 100.0,
+        "qualitative_contradiction_note": "No opposing sentiment stances detected."
+      }
+    ],
+    "disagreements": {
+      "rating_disagreements": [
+        {
+          "feature": "homework based performance analysis",
+          "sample_count": 2,
+          "min_rating": 3,
+          "max_rating": 5,
+          "spread": 2,
+          "std_dev": 1.414,
+          "agreement": 0.5
+        }
+      ],
+      "sentiment_disagreements": [],
+      "qualitative_oppositions": []
+    },
+    "segment_comparison": [
+      {
+        "segment": "Technology focused",
+        "sample_count": 3,
+        "unique_personas": 1,
+        "mean_rating": 4.0,
+        "median_rating": 4.0,
+        "std_rating": 1.0,
+        "mean_polarity": 0.57,
+        "positive_pct": 66.7,
+        "negative_pct": 0.0,
+        "mean_adoption": 85.0
+      },
+      {
+        "segment": "Price conscious",
+        "sample_count": 3,
+        "unique_personas": 1,
+        "mean_rating": 3.0,
+        "median_rating": 3.0,
+        "std_rating": 1.0,
+        "mean_polarity": 0.2,
+        "positive_pct": 33.3,
+        "negative_pct": 33.3,
+        "mean_adoption": 65.0
+      }
+    ],
+    "diversity_report": {
+      "panel_size": 2,
+      "unique_segments": 2,
+      "segment_distribution": {
+        "Price conscious": 1,
+        "Technology focused": 1
+      },
+      "target_segment_distribution": {},
+      "segment_alignment_ok": true,
+      "unique_cities": 2,
+      "unique_occupations": 2,
+      "age_min": 21,
+      "age_max": 29,
+      "psychographic_diversity_score": 1.0,
+      "exact_duplicate_pairs": [],
+      "high_similarity_pairs": [],
+      "consistency_warnings": [],
+      "diversity_limitations": [
+        "Synthetic personas reflect configured priors/prompts rather than probability-sampled human respondents."
+      ],
+      "is_diverse": true
+    },
+    "similar_responses": [],
+    "results": [
+      {
+        "user": {
+          "persona_id": "P-1001",
+          "name": "Maya Chen",
+          "age": 21,
+          "city": "Austin, TX",
+          "occupation": "College Student",
+          "income_bracket": "Under $30k",
+          "budget": "Low",
+          "behavior": "Price conscious",
+          "device": "iPhone 13",
+          "primary_pain_point": "Tight monthly budget",
+          "interest": "Affordable education",
+          "psychology": {
+            "risk_taking": "Low",
+            "price_sensitivity": "High",
+            "brand_loyalty": "Low",
+            "technology_adoption": "Medium"
+          }
+        },
+        "interview": [
+          {
+            "question": "Will you welcome these features for our product",
+            "answer": "I like the pay-as-you-go option, but the parent reports don't apply to me since I'm independent.",
+            "sentiment": "Neutral",
+            "polarity_score": 0.3,
+            "adoption_score": 65
+          }
+        ],
+        "testing": [
+          {
+            "feature": "pay as you go pricing for one on one online sessions",
+            "rating": 4,
+            "sentiment": "Positive",
+            "polarity_score": 0.8,
+            "feedback": "Flexible pricing fits my tight budget better than monthly subscriptions.",
+            "key_driver": "Cost control"
+          },
+          {
+            "feature": "homework based performance analysis",
+            "rating": 3,
+            "sentiment": "Neutral",
+            "polarity_score": 0.2,
+            "feedback": "Useful for tracking progress, but I worry about data accuracy.",
+            "key_driver": "Performance tracking"
+          },
+          {
+            "feature": "report generation on student metrics for parents",
+            "rating": 2,
+            "sentiment": "Negative / Skeptical",
+            "polarity_score": -0.4,
+            "feedback": "I live alone, so parent reports are irrelevant to my needs.",
+            "key_driver": "Relevance"
+          }
+        ],
+        "journey": [
+          "Download App",
+          "Submit Homework",
+          "View Analysis",
+          "Book Session",
+          "Pay Per Use"
+        ],
+        "execution": {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "mode": "agentic"
+        }
+      },
+      {
+        "user": {
+          "persona_id": "P-1002",
+          "name": "David Okafor",
+          "age": 29,
+          "city": "Seattle, WA",
+          "occupation": "Software Engineer",
+          "income_bracket": "Over $150k",
+          "budget": "High",
+          "behavior": "Technology focused",
+          "device": "MacBook Pro M3",
+          "primary_pain_point": "Clunky UX",
+          "interest": "Productivity tools",
+          "psychology": {
+            "risk_taking": "Medium",
+            "price_sensitivity": "Low",
+            "brand_loyalty": "Medium",
+            "technology_adoption": "High"
+          }
+        },
+        "interview": [
+          {
+            "question": "Will you welcome these features for our product",
+            "answer": "Yes, the core features are strong, but I need a cleaner UI to fully adopt this.",
+            "sentiment": "Positive",
+            "polarity_score": 0.7,
+            "adoption_score": 85
+          }
+        ],
+        "testing": [
+          {
+            "feature": "pay as you go pricing for one on one online sessions",
+            "rating": 4,
+            "sentiment": "Positive",
+            "polarity_score": 0.6,
+            "feedback": "Flexible pricing is great, but the booking interface feels too complex for a quick session.",
+            "key_driver": "Flexibility"
+          },
+          {
+            "feature": "homework based performance analysis",
+            "rating": 5,
+            "sentiment": "Positive",
+            "polarity_score": 0.9,
+            "feedback": "Automated analysis saves time and provides instant, actionable insights for students.",
+            "key_driver": "Efficiency"
+          },
+          {
+            "feature": "report generation on student metrics for parents",
+            "rating": 3,
+            "sentiment": "Neutral",
+            "polarity_score": 0.2,
+            "feedback": "Useful for parents, but the report layout is cluttered and hard to scan quickly.",
+            "key_driver": "Transparency"
+          }
+        ],
+        "journey": [
+          "Sign Up",
+          "Upload Homework",
+          "View Analysis",
+          "Book Tutor",
+          "Review Report"
+        ],
+        "execution": {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "mode": "agentic"
+        }
+      }
+    ]
+  },
+  "provenance": {
+    "experiment_id": null,
+    "app_version": "0.2.0-phase1",
+    "timestamp": "2026-12-12T10:18:13.437812+00:00",
+    "product_name": "AI Tutor",
+    "research_questions": [
+      "Will you welcome these features for our product"
+    ],
+    "tested_features": [
+      "pay as you go pricing for one on one online sessions",
+      "homework based performance analysis",
+      "report generation on student metrics for parents"
+    ],
+    "panel_size": 2,
+    "persona_ids": [
+      "P-1001",
+      "P-1002"
+    ],
+    "persona_generation_config": {
+      "requested_panel_size": 2,
+      "custom_persona_count": 0,
+      "segment_weights": {}
+    },
+    "primary_llm_provider": "gemini",
+    "primary_model_id": "gemini-3.5-flash-lite",
+    "providers_used": [
+      "gemini",
+      "groq"
+    ],
+    "models_used": [
+      "gemini-3.5-flash-lite",
+      "qwen/qwen3.8-27b"
+    ],
+    "stage_models": {
+      "coordinator": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "providers": [
+          "gemini"
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "mode": "agentic"
+      },
+      "audience": {
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "providers": [
+          "groq"
+        ],
+        "models": [
+          "qwen/qwen3.8-27b"
+        ],
+        "mode": "agentic"
+      },
+      "persona_evaluation": {
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "providers": [
+          "groq"
+        ],
+        "models": [
+          "qwen/qwen3.8-27b"
+        ],
+        "mode": "agentic"
+      },
+      "insights": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "providers": [
+          "gemini"
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "mode": "agentic"
+      }
+    },
+    "persona_executions": [
+      {
+        "persona_id": "P-1001",
+        "name": "Maya Chen",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "mode": "agentic"
+      },
+      {
+        "persona_id": "P-1002",
+        "name": "David Okafor",
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "mode": "agentic"
+      }
+    ],
+    "prompt_version": "2026-12-phase1",
+    "schema_version": "2",
+    "calibration_version": "1.1",
+    "rag_document_ids": [
+      "EXP-20261211_112232_18",
+      "EXP-20261211_113038_76",
+      "EXP-20261211_112517_03",
+      "EXP-20261211_153248_92"
+    ],
+    "random_seed": null,
+    "execution_config": {
+      "allow_baseline": false,
+      "orchestration_mode": "Agentic (CrewAI)",
+      "max_workers": 2,
+      "study_id": "STD-3e8cb94944",
+      "rag_mode": "tfidf",
+      "rag_chunks_retrieved": 4,
+      "rag_injection_flags": []
+    },
+    "execution_status": "completed"
+  }
+}

@@ -1,0 +1,12 @@
+{
+    "experiment_id": "20261211_153248_92",
+    "timestamp": "2026-12-11T15:32:48",
+    "product": "AI Tutor",
+    "question": "SHOULD WE HAVE THIS FEATURE EVEN IF HE DATA IS COLLECTED FROM THE USER",
+    "features": [
+        "AI BASED LEARNING"
+    ],
+    "number_of_users": 2,
+    "status": "Completed",
+    "result": "Top feature: AI BASED LEARNING (4.0/5) | Sentiment: Positive (+0.17) | Avg adoption: 50.0%"
+}

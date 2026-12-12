@@ -1,0 +1,15 @@
+{
+    "experiment_id": "20261208_200027_50",
+    "timestamp": "2026-12-08T20:00:27",
+    "product": "ERP SYSTEM",
+    "question": "What do you expect from this product? | Would you pay \u20b9499/month for a subscription? | What is your biggest frustration with existing tools?",
+    "features": [
+        "schedule builder",
+        "AUtomation",
+        "offline sync",
+        "smart reminders"
+    ],
+    "number_of_users": 3,
+    "status": "Completed",
+    "result": "Top feature: schedule builder (4.0/5) | Sentiment: Neutral (+0.10) | Avg adoption: 70.8%"
+}

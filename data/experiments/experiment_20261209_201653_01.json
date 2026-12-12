@@ -1,0 +1,15 @@
+{
+    "experiment_id": "20261209_201653_01",
+    "timestamp": "2026-12-09T20:16:53",
+    "product": "AI Study & Productivity Planner",
+    "question": "What do you expect from this product? | Would you pay \u20b9499/month for a subscription? | What is your biggest frustration with existing tools?",
+    "features": [
+        "AI schedule builder",
+        "student discount",
+        "offline sync",
+        "smart reminders"
+    ],
+    "number_of_users": 3,
+    "status": "Completed",
+    "result": "Top feature: AI schedule builder (4.67/5) | Sentiment: Positive (+0.31) | Avg adoption: 73.1%"
+}

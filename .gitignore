@@ -2,4 +2,6 @@ __pycache__/
 *.py[cod]
 .venv/
 .python-version
+.env
 data/*.db
+data/benchmarks/
